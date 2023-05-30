@@ -1,0 +1,13 @@
+Hey valued customers!
+Since we have moved our assets behind a paywall this is a short step by step process of whats required to get access to the following:
+
+- https://repo.gluu.org
+- https://jenkins.gluu.org/org/gluu 
+- docker images
+
+
+1. Please open a private [issue](https://support.gluu.org/tickets/add/) with the title `Getting access to the latest Gluu 4.x assets1 if not created already. If you do not have a public/private key set please refer to this [article](https://opensource.com/article/21/4/encryption-decryption-openssl) for creating one .
+2. Please upload a public key and attach your email or set of emails that you would like to receive the encrypted file holding your private credentials at.
+3. We will email you  the encrypted file at which you will open using your private key. The command should look something like `openssl rsautl -decrypt -inkey your_private.pem -in private_credentials.enc > private_credentials.txt`
+4. You should integrate these private credentials into your pipelines/systems and validate they work.
+5. Once you validate the credentials work we will mark the ticket closed. Otherwise, we will continue with supporting you until all your systems are up and running!
