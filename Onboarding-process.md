@@ -3,7 +3,7 @@ Since we have moved our assets behind a paywall this is a short step by step pro
 
 - https://repo.gluu.org
 - https://jenkins.gluu.org/org/gluu 
-- docker images
+- [docker images](https://www.gluu.org/docs/gluu-server/4.5/installation-guide/install-kubernetes/#requirements-for-accessing-docker-images-and-assets)
 
 
 1. Please open a private [issue](https://support.gluu.org/tickets/add/) with the title `Getting access to the latest Gluu 4.x assets1 if not created already. If you do not have a public/private key set please refer to this [article](https://opensource.com/article/21/4/encryption-decryption-openssl) for creating one .
