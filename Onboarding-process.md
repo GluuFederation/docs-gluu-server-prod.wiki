@@ -2,7 +2,7 @@ Hey valued customers!
 Since we have moved our assets behind a paywall this is a short step by step process of whats required to get access to the following:
 
 - https://repo.gluu.org
-- https://jenkins.gluu.org/org/gluu 
+- https://jenkins.gluu.org/maven/org/gluu
 - [docker images](https://www.gluu.org/docs/gluu-server/4.5/installation-guide/install-kubernetes/#requirements-for-accessing-docker-images-and-assets)
 
 
