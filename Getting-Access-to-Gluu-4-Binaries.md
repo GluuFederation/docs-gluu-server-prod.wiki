@@ -10,3 +10,7 @@ Since we have moved our assets behind a paywall this is a short step by step pro
 2. You will receive a secure email. Once you do you will be asked to confirm your email via OTP code sent. Once you enter the OTP you will have access to the secured email with the credentials to access the assets. Please note that the secure email will be automatically deleted after one week. 
 3. You should integrate these private credentials into your pipelines/systems and validate they work.
 4. Once you validate the credentials work we will mark the ticket closed. Otherwise, we will continue with supporting you until all your systems are up and running!
+5. Optional access to the GitHub private repos may be granted. Upon approval you will receive a key that will allow you to access the code https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys#using-multiple-repositories-on-one-server.
+
+
+
